@@ -1,0 +1,10 @@
+C:\LNU_3\KPP\lab_11_dod\bin\Debug\lab_11_dod.exe.config
+C:\LNU_3\KPP\lab_11_dod\bin\Debug\lab_11_dod.exe
+C:\LNU_3\KPP\lab_11_dod\bin\Debug\lab_11_dod.pdb
+C:\LNU_3\KPP\lab_11_dod\obj\Debug\lab_11_dod.csproj.AssemblyReference.cache
+C:\LNU_3\KPP\lab_11_dod\obj\Debug\lab_11_dod.Form1.resources
+C:\LNU_3\KPP\lab_11_dod\obj\Debug\lab_11_dod.Properties.Resources.resources
+C:\LNU_3\KPP\lab_11_dod\obj\Debug\lab_11_dod.csproj.GenerateResource.cache
+C:\LNU_3\KPP\lab_11_dod\obj\Debug\lab_11_dod.csproj.CoreCompileInputs.cache
+C:\LNU_3\KPP\lab_11_dod\obj\Debug\lab_11_dod.exe
+C:\LNU_3\KPP\lab_11_dod\obj\Debug\lab_11_dod.pdb
